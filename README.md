@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=akashkumar9661414801-art" alt="akashkumar9661414801-art" /></a> </p>
 
-- 🔭 I’m currently working on **Flappy Bird game**
+- 🔭 I’m currently working on **Statstics**
 
-- 🌱 I’m currently learning **Python**
+- 🌱 I’m currently learning **Machine learning**
 
 - 📫 How to reach me **akashkumar9661414801@gmail.com**
 
